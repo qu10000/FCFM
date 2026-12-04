@@ -32,11 +32,11 @@ the top-level folder `FCFM_release_v1.0/`.
 | `FCFM_v1.0_part3_reflectance.zip` | fused six-band reflectance (CT-FM and comparison methods) of the nine labeled inputs | about 1.1 GB |
 | `FCFM_v1.0_part4_training_samples.zip` | training and validation samples of CT-FM | about 0.3 GB |
 
-Part 1 is also available as a GitHub repository, https://github.com/qu10000/FCFM, whose root
-corresponds to the folder `FCFM_release_v1.0/`. Parts 2–4 are too large for GitHub; the link to
-the data archive that holds them will be added here once they are deposited. To run the model
-from a clone of the GitHub repository, copy the `data/` and `results/` folders of the extracted
-archives into the clone.
+Part 1 is the content of the GitHub repository https://github.com/qu10000/FCFM, whose root
+corresponds to the folder `FCFM_release_v1.0/`. Parts 2–4 are attached to the release of that
+repository: https://github.com/qu10000/FCFM/releases/tag/FCFM. To run the model from a clone of
+the repository, extract parts 2–4 and copy their `data/` and `results/` folders into the clone.
+`MANIFEST_sha256.csv` lists the SHA-256 checksum of each archive and of every file.
 
 Part 1 alone is enough to inspect the code and to recompute the water-map accuracy of FCFM and
 of the comparison methods whose water maps are included. Part 2 is needed to run the model
@@ -294,4 +294,4 @@ results are released under CC BY 4.0 (see `LICENSE.txt`).
 Qu, J., Yan, J., Qin, P., 2026. Landsat–MODIS flood mapping at 30 m using change-guided temporal
 fusion and height-constrained connectivity completion. Manuscript in preparation.
 
-The reference of the article and the DOI of the data archive will be added here when available.
+The reference of the article will be added here when it is available.
