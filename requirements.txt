@@ -1,0 +1,5 @@
+# Tested with Python 3.10 (Linux) and Python 3.12 (Windows)
+numpy>=2.2
+scipy>=1.15
+torch>=2.9        # the CPU build is sufficient
+rasterio>=1.4

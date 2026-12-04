@@ -1,0 +1,3 @@
+product,mean_iou,mean_iou_of_base_model,inputs_exceeding_base_model,inputs_exceeding_best_comparison_before_hcc,inputs_exceeding_best_comparison_after_hcc,inputs_exceeding_best_comparison_all_thresholds_zero
+FCFM (S),0.810481097318399,0.69939795675549,7/9,5/9,6/9,6/9
+FCFM (F),0.8124225963403108,0.7084797231875212,9/9,4/9,6/9,6/9

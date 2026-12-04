@@ -1,0 +1,42 @@
+{
+  "CT-S_seed17.pt": {
+    "configuration": "CT-S",
+    "base_fusion": "STARFM",
+    "seed": 17,
+    "selected_step": 1400,
+    "total_steps": 1600,
+    "water_loss_weight": 0.03,
+    "parameters": 4903,
+    "sha256": "37d547e5a12ca53700cefb96a4581ee819f4bb240085d349bf17ab33e07d4ec3"
+  },
+  "CT-S_seed31.pt": {
+    "configuration": "CT-S",
+    "base_fusion": "STARFM",
+    "seed": 31,
+    "selected_step": 200,
+    "total_steps": 1600,
+    "water_loss_weight": 0.03,
+    "parameters": 4903,
+    "sha256": "02edf6f824685f2b430baca94c1fe12bb933a65e8c019b308a0bbb036d9fabf3"
+  },
+  "CT-F_seed17.pt": {
+    "configuration": "CT-F",
+    "base_fusion": "FSDAF",
+    "seed": 17,
+    "selected_step": 400,
+    "total_steps": 1600,
+    "water_loss_weight": 0.01,
+    "parameters": 4903,
+    "sha256": "15b7ffe691e08e6c0c27bd10106cadb4286f7fa350df0fcf2f1684f18ea22d5a"
+  },
+  "CT-F_seed31.pt": {
+    "configuration": "CT-F",
+    "base_fusion": "FSDAF",
+    "seed": 31,
+    "selected_step": 200,
+    "total_steps": 1600,
+    "water_loss_weight": 0.01,
+    "parameters": 4903,
+    "sha256": "1e5f6ebe5e470b851bb44502303529665a48872cd464995d280dd48e70c1cd48"
+  }
+}

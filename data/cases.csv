@@ -1,0 +1,28 @@
+case_id,region,experiment,modis_product,target_modis_start,target_modis_end,reference_landsat_date,reference_modis_start,reference_modis_end,label_landsat_date,valid_label_pixels,rows,cols,crs,study_area_pixels,study_area_km2
+brazil_porto_alegre_composite_2024-05-08,brazil_porto_alegre,cross-basin (Brazil),"MOD09A1 (Terra, 8-day composite)",2024-05-08,2024-05-15,2024-02-02,2024-02-02,2024-02-09,2024-05-08,1696341,1480,1289,EPSG:32722,1900688,1710.62
+poyang_composite_2020-04-15,poyang,stable period,"MOD09A1 (Terra, 8-day composite)",2020-04-14,2020-04-21,2020-03-14,2020-03-13,2020-03-20,2020-04-15,479532,741,652,EPSG:32650,479532,431.58
+poyang_composite_2020-08-05,poyang,flood period (main experiment),"MOD09A1 (Terra, 8-day composite)",2020-08-04,2020-08-11,2020-03-14,2020-03-13,2020-03-20,2020-08-05,474782,741,652,EPSG:32650,479532,431.58
+poyang_composite_2020-08-21,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-08-20,2020-08-27,2020-03-14,2020-03-13,2020-03-20,2020-08-21,479532,741,652,EPSG:32650,479532,431.58
+poyang_composite_2020-09-06,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-09-05,2020-09-12,2020-03-14,2020-03-13,2020-03-20,2020-09-06,479484,741,652,EPSG:32650,479532,431.58
+poyang_composite_2020-10-08,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-10-07,2020-10-14,2020-03-14,2020-03-13,2020-03-20,2020-10-08,476244,741,652,EPSG:32650,479532,431.58
+poyang_daily_2020-08-02,poyang,daily input,"MOD09GA (Terra, daily)",2020-08-02,2020-08-02,2020-03-14,2020-03-15,2020-03-15,2020-08-05,474782,741,652,EPSG:32650,479532,431.58
+poyang_daily_Terra_2020-08-06,poyang,daily input,"MOD09GA (Terra, daily)",2020-08-06,2020-08-06,2020-03-14,2020-03-15,2020-03-15,2020-08-05,474782,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-05-16,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-05-16,2020-05-23,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-05-24,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-05-24,2020-05-31,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-06-01,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-06-01,2020-06-08,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-06-09,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-06-09,2020-06-16,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-06-17,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-06-17,2020-06-24,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-06-25,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-06-25,2020-07-02,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-07-03,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-07-03,2020-07-10,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-07-11,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-07-11,2020-07-18,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-07-19,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-07-19,2020-07-26,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-07-27,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-07-27,2020-08-03,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-08-12,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-08-12,2020-08-19,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-08-28,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-08-28,2020-09-04,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-09-13,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-09-13,2020-09-20,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-09-21,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-09-21,2020-09-28,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-09-29,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-09-29,2020-10-06,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-10-15,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-10-15,2020-10-22,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-10-23,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-10-23,2020-10-30,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+poyang_series_2020-10-31,poyang,long time series,"MOD09A1 (Terra, 8-day composite)",2020-10-31,2020-11-07,2020-03-14,2020-03-13,2020-03-20,,,741,652,EPSG:32650,479532,431.58
+sudan_khartoum_2020_composite_2020-09-02,sudan_khartoum_2020,cross-basin (Sudan),"MOD09A1 (Terra, 8-day composite)",2020-08-28,2020-09-04,2020-05-29,2020-05-24,2020-05-31,2020-09-02,3554475,2217,1615,EPSG:32636,3559229,3203.31

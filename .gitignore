@@ -1,0 +1,7 @@
+# large archives extracted into a clone, and local outputs
+data/cases/
+data/training/
+*_reflectance.npy
+output/
+__pycache__/
+*.pyc
