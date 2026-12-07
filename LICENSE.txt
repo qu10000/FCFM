@@ -2,7 +2,7 @@ Code (directory code/)
 ----------------------
 MIT License
 
-Copyright (c) 2026 Qu Jianhua, Yan Junjie, Qin Pin
+Copyright (c) 2026 Jianhua Qu,Junjie Yan, Pin Qin
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software
 and associated documentation files (the "Software"), to deal in the Software without
