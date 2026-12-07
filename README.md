@@ -3,7 +3,7 @@
 This package accompanies the manuscript
 
 > **Landsat–MODIS flood mapping at 30 m using change-guided temporal fusion and height-constrained connectivity completion**
-> Qu Jianhua, Yan Junjie, Qin Pin — manuscript in preparation (2026); the reference will be added here when the article is published.
+> Jianhua Qu, Junjie Yan, Pin Qin — manuscript in preparation (2026); the reference will be added here when the article is published.
 
 FCFM (Fusion–Connectivity Flood Mapping) produces a 30 m water map for a target date from a
 reference Landsat image, a reference and a target MODIS observation, and elevation data.
@@ -291,7 +291,7 @@ results are released under CC BY 4.0 (see `LICENSE.txt`).
 
 ## 8. How to cite
 
-Qu, J., Yan, J., Qin, P., 2026. Landsat–MODIS flood mapping at 30 m using change-guided temporal
+J. Qu,J. Yan, P. Qin, 2026. Landsat–MODIS flood mapping at 30 m using change-guided temporal
 fusion and height-constrained connectivity completion. Manuscript in preparation.
 
 The reference of the article will be added here when it is available.
