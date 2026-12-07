@@ -291,7 +291,7 @@ results are released under CC BY 4.0 (see `LICENSE.txt`).
 
 ## 8. How to cite
 
-J. Qu,J. Yan, P. Qin, 2026. Landsat–MODIS flood mapping at 30 m using change-guided temporal
+J. Qu, J. Yan, P. Qin, 2026. Landsat–MODIS flood mapping at 30 m using change-guided temporal
 fusion and height-constrained connectivity completion. Manuscript in preparation.
 
 The reference of the article will be added here when it is available.
